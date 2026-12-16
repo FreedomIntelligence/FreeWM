@@ -33,26 +33,26 @@
 
 ---
 
-## At a Glance
+## 📊 At a Glance
 
 All numbers below are measured from a **single 4-step causal streaming model** on heterogeneous 2×H20Z inference:
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <h3>57.5 FPS</h3>
+      <h3>⚡ 57.5 FPS</h3>
       <sub>Steady 4-step causal streaming<br>(14.0 GiB peak VRAM)</sub>
     </td>
     <td align="center" width="25%">
-      <h3>565 ms</h3>
+      <h3>⏱️ 565 ms</h3>
       <sub>Event → First-Correct-RGB P50<br>(0 stale drops, strict causal)</sub>
     </td>
     <td align="center" width="25%">
-      <h3>0 / 16 (0%)</h3>
+      <h3>🛡️ 0 / 16 (0%)</h3>
       <sub>Held-out open-world<br>background false triggers</sub>
     </td>
     <td align="center" width="25%">
-      <h3>−99.0%</h3>
+      <h3>🧠 −99.0%</h3>
       <sub>Same-coordinate counterfactual<br>intent shutoff (TV · Lamp −95.3%)</sub>
     </td>
   </tr>
@@ -60,7 +60,7 @@ All numbers below are measured from a **single 4-step causal streaming model** o
 
 ---
 
-## Why FreeWM?
+## ✨ Why FreeWM?
 
 Existing video world models excel at ego-centric navigation (*camera / WASD*), but treat the world as a passive backdrop you can only walk through. Moving to **object-centric interaction** introduces a fundamental challenge: *a raw pixel coordinate $(x, y)$ is semantically under-determined* — clicking a lamp, a door, a cup, or an empty wall should never mean the same thing.
 
@@ -83,16 +83,16 @@ Existing video world models excel at ego-centric navigation (*camera / WASD*), b
 
 ---
 
-## Core Design Principles
+## 🧩 Core Design Principles
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Geometry–Semantics Decoupling</h4>
+      <h4>🔗 Geometry–Semantics Decoupling</h4>
       Naively concatenating VLM features into cross-attention is easily overridden by strong local spatial control heads, while forcing spatial heads to absorb static negatives degrades foreground responsiveness. FreeWM decouples <em>where</em> to act (pixel-aligned geometry) from <em>whether and how</em> the scene should respond (visual-language affordance gating &amp; native semantic projection), cutting background false triggers to <strong>0/16</strong> and reaching up to <strong>−99.0%</strong> same-coordinate intent suppression without sacrificing object responsiveness.
     </td>
     <td width="50%" valign="top">
-      <h4>Counterfactual Grounding &amp; Causal Streaming</h4>
+      <h4>🌊 Counterfactual Grounding &amp; Causal Streaming</h4>
       Ordinary video datasets exhibit strong selection bias—every tracked cue correlates with motion. FreeWM pairs counterfactual spatial and intent interventions with decoupled 4-step causal streaming distillation and asynchronous VLM/VAE serving, keeping pre-interaction frames strictly untouched while delivering <strong>57.5 FPS</strong> steady throughput and <strong>565 ms</strong> interactive RGB latency.
     </td>
   </tr>
@@ -100,7 +100,7 @@ Existing video world models excel at ego-centric navigation (*camera / WASD*), b
 
 ---
 
-## Demos
+## 🎬 Demos
 
 ### 01 · Semantically Grounded Counterfactual Control
 
@@ -138,7 +138,7 @@ Evaluated on strictly held-out unseen open-world scenes, FreeWM's 4-step streami
 
 ---
 
-## Quantitative Analysis
+## 📈 Quantitative Analysis
 
 ### Controlled Architectural Ablation
 
@@ -160,22 +160,22 @@ Combining 4-step causal distillation with heterogeneous 2×H20Z execution (`TAEW
 
 ---
 
-## FreeWM Family
+## 🌐 FreeWM Family
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <h4>FreeWM</h4>
+      <h4>🎯 FreeWM</h4>
       <sub><code>Core · Preview</code></sub><br><br>
       Open-world object-interactive neural video world model — click, drag, push, and semantically steer objects in real time (<strong>57.5 FPS</strong>, 4-step causal streaming).
     </td>
     <td width="33.3%" valign="top">
-      <h4>FreeWM-Stream</h4>
+      <h4>⚡ FreeWM-Stream</h4>
       <sub><code>Infra · In Progress</code></sub><br><br>
       Low-latency causal streaming serving engine, heterogeneous async VLM/VAE execution pipeline, and live interactive web playground.
     </td>
     <td width="33.3%" valign="top">
-      <h4>FreeWM-3D</h4>
+      <h4>🧊 FreeWM-3D</h4>
       <sub><code>Future Exploration</code></sub><br><br>
       Agentic video-to-3D reconstruction — leveraging VLM agents and 3D toolchains to build explicit, programmable, and physically persistent interactive 3D worlds.
     </td>
@@ -184,7 +184,7 @@ Combining 4-step causal distillation with heterogeneous 2×H20Z execution (`TAEW
 
 ---
 
-## Todo
+## 📋 Todo
 
 - [x] **Project Preview** — Interactive visual showcase & core design overview
 - [ ] **Technical Report & Scaling** — Full method, counterfactual ablations & open-world data/compute scaling
@@ -196,7 +196,7 @@ Combining 4-step causal distillation with heterogeneous 2×H20Z execution (`TAEW
 
 ---
 
-## Citation
+## 📝 Citation
 
 If you find FreeWM inspiring or useful for your research, please consider citing:
 
@@ -208,6 +208,6 @@ If you find FreeWM inspiring or useful for your research, please consider citing
 }
 ```
 
-## Acknowledgements
+## 🙏 Acknowledgements
 
 FreeWM builds upon the open-source video generation and multimodal ecosystem, including [Wan2.2](https://github.com/Wan-Video/Wan2.2), [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL), and streaming latent video codecs.
