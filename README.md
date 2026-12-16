@@ -136,6 +136,52 @@ Evaluated on strictly held-out unseen open-world scenes, FreeWM's 4-step streami
 
 ---
 
+## 📈 Quantitative Analysis
+
+### Controlled Architectural Ablation
+
+Evaluated under the exact same Wan2.2-5B backbone and causal protocol, FreeWM's factorized affordance gating eliminates background false triggers (**0/16**) while preserving crisp foreground response and **−96.2% / −99.0%** same-coordinate intent shutoff—without the foreground collapse seen in text-only counterfactual training.
+
+<div align="center">
+  <img src="assets/chart_ablation.png" alt="Controlled Architectural Ablation" width="100%">
+</div>
+
+<br>
+
+### Real-Time Causal Streaming Latency
+
+Combining 4-step causal distillation with heterogeneous 2×H20Z execution (`TAEW2.2` streaming decode + asynchronous `SinglePass Qwen3-VL` structured RoI prefill overlapped behind chunk boundary wait) compresses end-to-end *Event → First-Correct-RGB* latency by **3.7×** down to **565 ms** at **57.5 FPS** steady throughput (`0 ms` VLM stall, `14.0 GiB` peak VRAM).
+
+<div align="center">
+  <img src="assets/chart_latency_breakdown.png" alt="Real-Time Streaming Latency Breakdown" width="100%">
+</div>
+
+---
+
+## 🌐 FreeWM Family
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <h4>🎯 FreeWM</h4>
+      <sub><code>Core · Preview</code></sub><br><br>
+      Open-world object-interactive neural video world model — click, drag, push, and semantically steer objects in real time (<strong>57.5 FPS</strong>, 4-step causal streaming).
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>⚡ FreeWM-Stream</h4>
+      <sub><code>Infra · In Progress</code></sub><br><br>
+      Low-latency causal streaming serving engine, heterogeneous async VLM/VAE execution pipeline, and live interactive web playground.
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>🧊 FreeWM-3D</h4>
+      <sub><code>Future Exploration</code></sub><br><br>
+      Agentic video-to-3D reconstruction — leveraging VLM agents and 3D toolchains to build explicit, programmable, and physically persistent interactive 3D worlds.
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📋 Todo
 
 - [x] 🚀 **Project Preview** — Interactive visual showcase & core design overview
