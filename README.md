@@ -136,7 +136,7 @@ Evaluated on strictly held-out unseen open-world scenes, FreeWM's 4-step streami
 
 ---
 
-## 🗺️ Release Roadmap
+## 📋 Todo
 
 | Milestone | Description | Status |
 | :--- | :--- | :---: |
