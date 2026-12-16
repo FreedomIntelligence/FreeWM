@@ -203,7 +203,7 @@ If you find FreeWM inspiring or useful for your research, please consider citing
 ```bibtex
 @misc{freewm2026,
   title  = {FreeWM: Towards Open-World Object-Interactive Video World Models},
-  author = {FreeWM Team},
+  author = {FreeWM Team, FreedomIntelligence},
   year   = {2026}
 }
 ```
