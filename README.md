@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header_banner.png" alt="FreeWM: Towards Open-World Object-Interactive Video World Models" width="90%">
+<h1>FreeWM</h1>
 
-<br>
+<h3><em>Towards Open-World Object-Interactive Video World Models</em></h3>
 
 <p>
   <a href="#demos"><img src="https://img.shields.io/badge/Streaming-57.5%20FPS%20%C2%B7%204--Step-1F3A5F?style=for-the-badge" alt="57.5 FPS"></a>
