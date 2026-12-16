@@ -40,15 +40,15 @@ Existing video world models excel at ego-centric navigation (*camera / WASD*), b
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <h4>🎯 Object-Centric Interaction</h4>
+      <h4>01 · Object-Centric Interaction</h4>
       Unifies discrete clicks, continuous drags, localized physical impulses, and semantic user intent in one open-world video model.
     </td>
     <td width="33.3%" valign="top">
-      <h4>🧠 Semantically Actionable</h4>
+      <h4>02 · Semantically Actionable</h4>
       Grounds spatial cues in visual-language affordance and intent — breaking naive spatial shortcuts so background clicks and suppressed intents stay silent.
     </td>
     <td width="33.3%" valign="top">
-      <h4>⚡ Real-Time Causal Streaming</h4>
+      <h4>03 · Real-Time Causal Streaming</h4>
       Strictly causal few-step autoregressive generation built for live, sub-second interactive sessions with crisp long-horizon consistency.
     </td>
   </tr>
@@ -116,10 +116,12 @@ Evaluated on strictly unseen open-world scenes, FreeWM triggers localized foregr
 | Milestone | Description | Status |
 | :--- | :--- | :---: |
 | **Project Preview** | Interactive visual showcase & core design overview | ![Available](https://img.shields.io/badge/Available-2ea043?style=flat-square) |
-| **Technical Report** | Full method, counterfactual ablations & scaling study | ![In Progress](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
-| **Inference & Playground** | Real-time causal streaming engine & interactive web UI | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
-| **Pretrained Checkpoints** | Scaled open-world object-interactive weights | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
-| **Evaluation Benchmark** | Held-out open-world object-interaction & counterfactual suite | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
+| **Technical Report & Scaling** | Full method, counterfactual ablations & open-world data/compute scaling | ![In Progress](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
+| **Real-Time Streaming Infra** | Low-latency causal serving engine, async VLM/VAE pipeline & interactive web playground | ![In Progress](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
+| **Pretrained Checkpoints** | Scaled open-world object-interactive world model weights | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
+| **Multi-Turn & Multi-Intent Control** | Same-object multi-outcome intent steering & long-horizon multi-turn state persistence | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
+| **Open-World Evaluation Benchmark** | Held-out object-interaction, counterfactual affordance & live latency benchmark | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
+| **Future Work · Agentic 3D Worlds** | Reconstructing explicit, programmable & physically interactive 3D scenes from video via VLM agents | ![Exploring](https://img.shields.io/badge/Exploring-8957e5?style=flat-square) |
 
 ---
 
