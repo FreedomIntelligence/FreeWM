@@ -62,7 +62,7 @@ All numbers below are measured from a **single 4-step causal streaming model** o
 
 ## ✨ Why FreeWM?
 
-Existing video world models excel at ego-centric navigation (*camera / WASD*), but treat the world as a passive backdrop you can only walk through. Moving to **object-centric interaction** introduces a fundamental challenge: *a raw pixel coordinate $(x, y)$ is semantically under-determined* — clicking a lamp, a door, a cup, or an empty wall should never mean the same thing.
+Existing video world models excel at ego-centric navigation (*camera / WASD*), but treat the world as a passive backdrop you can only walk through. Moving to **object-centric interaction** introduces a fundamental challenge: *a raw pixel coordinate* `(x, y)` *is semantically under-determined* — clicking a lamp, a door, a cup, or an empty wall should never mean the same thing.
 
 <table>
   <tr>
