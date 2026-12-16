@@ -138,15 +138,13 @@ Evaluated on strictly held-out unseen open-world scenes, FreeWM's 4-step streami
 
 ## 📋 Todo
 
-| Milestone | Description | Status |
-| :--- | :--- | :---: |
-| 🚀 **Project Preview** | Interactive visual showcase & core design overview | ![Available](https://img.shields.io/badge/Available-2ea043?style=flat-square) |
-| 📄 **Technical Report & Scaling** | Full method, counterfactual ablations & open-world data/compute scaling | ![In Progress](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
-| ⚙️ **Real-Time Streaming Infra** | Low-latency causal serving engine, async VLM/VAE pipeline & interactive web playground | ![In Progress](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
-| 📦 **Pretrained Checkpoints** | Scaled open-world object-interactive world model weights | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
-| 🎛️ **Multi-Turn & Multi-Intent Control** | Same-object multi-outcome intent steering & long-horizon multi-turn state persistence | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
-| 📏 **Open-World Evaluation Benchmark** | Held-out object-interaction, counterfactual affordance & live latency benchmark | ![Planned](https://img.shields.io/badge/Planned-6e7681?style=flat-square) |
-| 🧊 **Future Work · Agentic 3D Worlds** | Reconstructing explicit, programmable & physically interactive 3D scenes from video via VLM agents | ![Exploring](https://img.shields.io/badge/Exploring-8957e5?style=flat-square) |
+- [x] 🚀 **Project Preview** — Interactive visual showcase & core design overview
+- [ ] 📄 **Technical Report & Scaling** — Full method, counterfactual ablations & open-world data/compute scaling
+- [ ] ⚙️ **Real-Time Streaming Infra** — Low-latency causal serving engine, async VLM/VAE pipeline & interactive web playground
+- [ ] 📦 **Pretrained Checkpoints** — Scaled open-world object-interactive world model weights
+- [ ] 🎛️ **Multi-Turn & Multi-Intent Control** — Same-object multi-outcome intent steering & long-horizon multi-turn state persistence
+- [ ] 📏 **Open-World Evaluation Benchmark** — Held-out object-interaction, counterfactual affordance & live latency benchmark
+- [ ] 🧊 **Future Work · Agentic 3D Worlds** — Reconstructing explicit, programmable & physically interactive 3D scenes from video via VLM agents
 
 ---
 
