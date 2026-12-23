@@ -90,9 +90,57 @@ The exact same spatial click coordinate produces fundamentally different physica
 
 <br>
 
-### 02 · Physical Impulse &amp; Multi-Object Dynamics
+### 02 · 4-Step Directional Physical Impulse (Deformable &amp; Rigid)
 
-Within the same unified spatial conditioning space, FreeWM captures continuous physical dynamics—from chain-reaction rigid-body collapse to localized multi-object force impulses.
+Generated directly by our **4-step real-time distilled model**, the same spatial conditioning space resolves both continuous elastic deformation and 180° directional impulse reversals: pushing the potted carnation induces elastic bending and rebound while zero force keeps it upright; reversing the impulse on the rigid sphere launches it in the opposite direction and triggers a secondary collision.
+
+<div align="center">
+  <img src="assets/demo_directional_force.gif" alt="4-Step Directional Physical Impulse on Deformable Plant and Rigid Spheres" width="100%">
+  <p>
+    <sub>
+      <strong>4-Step Real-Time Counterfactual Physics.</strong> Top: deformable plant under applied impulse (+F) vs. zero force (No-Op). Bottom: rigid-body sphere under forward impulse (+F) vs. 180° reversed impulse (−F).
+      &nbsp;·&nbsp; <a href="assets/demo_directional_force.mp4">Watch full-resolution MP4 ↗</a>
+    </sub>
+  </p>
+</div>
+
+<br>
+
+### 03 · 4-Step Same-Frame Multi-Object Selectivity
+
+Starting from the exact same initial frame in a multi-object indoor scene, clicking distinct targets selectively activates each localized region (overhead kitchen illumination vs. centered hearth glow) while No-Op leaves the entire scene unchanged — all synthesized in **4 denoising steps**.
+
+<div align="center">
+  <img src="assets/demo_multi_object.gif" alt="4-Step Same-Frame Multi-Object Selectivity" width="100%">
+  <p>
+    <sub>
+      <strong>4-Step Same-Frame Multi-Object Isolation.</strong> Left: click target A (overhead lighting). Center: click target B (localized hearth glow). Right: no interaction (scene unchanged).
+      &nbsp;·&nbsp; <a href="assets/demo_multi_object.mp4">Watch full-resolution MP4 ↗</a>
+    </sub>
+  </p>
+</div>
+
+<br>
+
+### 04 · 4-Step Long-Horizon Causal KV Streaming (165 Frames · 10.2s)
+
+With strictly causal KV-cached streaming, our **4-step model** sustains sharp, drift-free visual fidelity across **165 autoregressive frames (10.2 seconds)**: clicking the actionable ceiling lamp maintains persistent warm illumination throughout the horizon, whereas clicking non-affordant background glass remains static for the full rollout.
+
+<div align="center">
+  <img src="assets/demo_long_horizon_kv.gif" alt="4-Step 165-Frame Long-Horizon Causal KV Streaming" width="100%">
+  <p>
+    <sub>
+      <strong>10.2-Second Autoregressive KV Streaming (4-Step).</strong> Left: actionable ceiling lamp click persists across 165 frames. Right: non-affordant background click remains static across 165 frames.
+      &nbsp;·&nbsp; <a href="assets/demo_long_horizon_kv.mp4">Watch full-resolution MP4 ↗</a>
+    </sub>
+  </p>
+</div>
+
+<br>
+
+### 05 · Chain-Reaction &amp; Multi-Object Physical Dynamics
+
+Within the same unified spatial conditioning space, FreeWM captures continuous rigid-body dynamics—from chain-reaction domino collapse to localized multi-object force impulses.
 
 <div align="center">
   <img src="assets/demo_physics.gif" alt="Physical Impulse and Multi-Object Dynamics" width="100%">
